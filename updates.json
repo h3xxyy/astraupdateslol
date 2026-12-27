@@ -1,13 +1,14 @@
 {
-  "version": "1.6.7",
+  "version": "1.6.8",
   "published": "2026-12-27",
   "notes": [
-    "Built-in updates: check, download and restart from Home -> About.",
-    "Updates are distributed through GitHub Releases."
+    "Installer finds Roblox by version instead of a fixed folder name.",
+    "Uninstall restores every Roblox version folder Astra has patched.",
+    "Updates that don't finish are reported the next time Astra opens."
   ],
   "setup": {
-    "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/1/AstraSetup.exe",
-    "sha256": "0ad131c65c4e4d0d93b8348df89e8aae79301e09a98c24d81858be506281259d",
-    "size": 49548800
+    "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/2/AstraSetup.exe",
+    "sha256": "826864bb84e84ba98e31ed554a2a99767f3811bea768c715f142605d123d6f98",
+    "size": 49571328
   }
 }
