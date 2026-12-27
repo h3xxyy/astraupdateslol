@@ -1,1 +1,14 @@
+{
+  "version": "1.6.7",
+  "published": "2026-12-27",
+  "notes": [
+    "Built-in updates: check, download and restart from Home -> About.",
+    "Updates are distributed through GitHub Releases."
+  ],
+  "setup": {
+    "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/1/AstraSetup.exe",
+    "sha256": "0ad131c65c4e4d0d93b8348df89e8aae79301e09a98c24d81858be506281259d",
+    "size": 49548800
+  }
+}
 
