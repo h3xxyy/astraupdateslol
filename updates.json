@@ -1,17 +1,16 @@
 {
-  "version": "1.6.9",
+  "version": "2.0.0",
   "published": "2026-12-28",
   "notes": [
-    "Installer finds Roblox by version instead of a fixed folder name.",
-    "Uninstall restores every Roblox version folder Astra has patched.",
-    "Updates that don't finish are reported the next time Astra opens.",
+    "Launch waits for the Roblox window before loading the module, so a cold start can no longer close the client.",
+    "Bundles the Visual C++ runtime next to the loader so fresh PCs can attach.",
     "Updated core and emulator for Roblox 0.751.0.7511605.",
     "Internal overlay and pop-up notices removed; saveinstance() reports in the Roblox console.",
-    "Bundles the Visual C++ runtime next to the loader so fresh PCs can attach."
+    "Installer finds Roblox by version, uninstall restores every patched folder, and unfinished updates are reported on next open."
   ],
   "setup": {
-    "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/3/AstraSetup.exe",
-    "sha256": "bede790106369f0319cc6693821626ac211c1d61da0e56bff9eefca04b058f8d",
-    "size": 49879552
+    "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/2/AstraSetup.exe",
+    "sha256": "0a995fe6798a5994c369f869d0c9cb074e99ef02e198949d05d61f79e81a9066",
+    "size": 49876480
   }
 }
