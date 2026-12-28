@@ -6,11 +6,12 @@
     "Bundles the Visual C++ runtime next to the loader so fresh PCs can attach.",
     "Updated core and emulator for Roblox 0.751.0.7511605.",
     "Internal overlay and pop-up notices removed; saveinstance() reports in the Roblox console.",
-    "Installer finds Roblox by version, uninstall restores every patched folder, and unfinished updates are reported on next open."
+    "Installer finds Roblox by version, uninstall restores every patched folder, and unfinished updates are reported on next open.",
+    "Hub search reads the API response correctly and retries automatically when the script service is unavailable."
   ],
   "setup": {
     "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/2/AstraSetup.exe",
-    "sha256": "0a995fe6798a5994c369f869d0c9cb074e99ef02e198949d05d61f79e81a9066",
-    "size": 49876480
+    "sha256": "daf69f258d6a690a965eb470d777ea70584975b87a454aca8fe66b0aaf4078cb",
+    "size": 49883136
   }
 }
