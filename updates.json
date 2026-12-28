@@ -10,7 +10,7 @@
     "Bundles the Visual C++ runtime next to the loader so fresh PCs can attach."
   ],
   "setup": {
-    "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/2/AstraSetup.exe",
+    "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/3/AstraSetup.exe",
     "sha256": "bede790106369f0319cc6693821626ac211c1d61da0e56bff9eefca04b058f8d",
     "size": 49879552
   }
