@@ -1,16 +1,15 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "published": "2027-01-01",
   "notes": [
-    "Major UI overhaul across Home, Editor, Hub and Settings",
-    "Fast, reliable launch - fixed Roblox hanging or never opening a window",
-    "Fixed Roblox randomly going unresponsive during play",
-    "Handles an already-running background Roblox tray process",
-    "Updated for Roblox 0.751.0.7511608"
+    "Fixed Launch showing 'Astra needs to be reinstalled' when an older Roblox build folder was present",
+    "Survives a stray Roblox folder with a higher version number",
+    "Launch now clears leftover background Roblox processes first",
+    "Longer attach wait on slow cold starts"
   ],
   "setup": {
-    "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/4/AstraSetup.exe",
-    "sha256": "c0c597a21ea71295eeda86f69b813f23c8a2751a0d26757b41ed7f0078ee4b7c",
+    "url": "https://github.com/h3xxyy/astraupdateslol/releases/download/5/AstraSetup.exe",
+    "sha256": "af0f15f776702042213a7b12a8f1a40d7971fbc401cc192b4bf0a7d5e608b8b9",
     "size": 49873408
   }
 }
